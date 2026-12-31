@@ -20,6 +20,7 @@ SailwindZh 是一款针对游戏《Sailwind》的非官方汉化补丁，其内�
 
 ## 二、安装方法
 
+0. 点击屏幕右侧的 Release 按钮，找到最新版本的补丁并下载。
 1. 完全退出 Sailwind。
 2. 将压缩包里的 `SailwindZh` 文件夹解压到 `Sailwind.exe` 所在目录，使目录结构变成下面这样：
 
