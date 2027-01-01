@@ -1,0 +1,63 @@
+name: 问题反馈
+description: 报告汉化补丁的漏翻、文字错位、字体异常、闪退或兼容性问题
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先完全退出游戏，运行 `SailwindZh/report.bat`，把桌面上生成的 `SailwindZh_report_日期时间.txt` 内容粘贴到下方。报告不包含存档文件，可以放心公开。
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 请描述实际看到的现象，以及期望看到的结果。
+    validations:
+      required: true
+  - type: input
+    id: patch_version
+    attributes:
+      label: 补丁版本
+      placeholder: 例如 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: game_version
+    attributes:
+      label: 游戏版本
+      placeholder: 例如 1.0.7
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 出现位置与操作步骤
+      description: 问题出现在哪个界面或位置？当时正在进行什么操作？
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: report.bat 报告内容
+      description: 把 report.bat 在桌面生成的 txt 文件全部内容粘贴到这里。
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: 其它模组
+      description: 是否同时安装了其它模组？如有，请列出名称。
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 截图或补充说明
+      description: 可以直接把图片拖入此区域（可选）。
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认
+      options:
+        - label: 我已确认运行 report.bat 时游戏已完全退出，且没有修改报告内容。
+          required: true
